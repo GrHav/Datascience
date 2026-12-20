@@ -105,7 +105,7 @@ Aplikasi terbuka di `http://localhost:8501`. Ada 3 tab: Prediksi Individu, Predi
 ### Streamlit Community Cloud
 1. Unggah isi folder ini ke repository GitHub publik. Pastikan `app.py`, `requirements.txt`, dan folder `model/` ikut.
 2. Buka https://share.streamlit.io, pilih New app, pilih repo dan branch, isi file utama `app.py`, lalu Deploy.
-3. Link prototype: *(tempel link Streamlit Community Cloud di sini)*
+3. Link prototype: https://datascience-6a3l6vecmz63sc796mqpna.streamlit.app/
 
 ### Menjalankan ulang notebook
 ```bash
