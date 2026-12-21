@@ -42,7 +42,7 @@ submission
 ├── app.py
 ├── README.md
 ├── requirements.txt
-└── robertvarian_dicoding-dashboard-1.png, robertvarian_dicoding-dashboard-2.png
+└── robertvarian-dashboard-1.png, robertvarian-dashboard-2.png
 ```
 
 **Setup environment:**
@@ -58,8 +58,8 @@ Dashboard **Monitoring Performa dan Risiko Dropout Mahasiswa - Jaya Jaya Institu
 
 - **Link dashboard:** https://datastudio.google.com/reporting/b5d8f866-d557-4f5d-a956-53b5ab9f2848
 
-![Dashboard halaman 1](robertvarian_dicoding-dashboard-1.png)
-![Dashboard halaman 2](robertvarian_dicoding-dashboard-2.png)
+![Dashboard halaman 1](robertvarian-dashboard-1.png)
+![Dashboard halaman 2](robertvarian-dashboard-2.png)
 
 **Cara membaca.** "Proporsi dropout" pada grafik adalah Dropout ÷ (Dropout + Graduate); mahasiswa Enrolled tidak dihitung karena hasil akhirnya belum diketahui. Garis atau label *n* pada kategori menunjukkan jumlah mahasiswa berstatus final di kategori tersebut, sehingga kategori kecil dibaca dengan hati-hati. Seluruh angka di bawah adalah kondisi tanpa filter.
 
